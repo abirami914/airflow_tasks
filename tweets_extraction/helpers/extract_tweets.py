@@ -5,7 +5,7 @@ import boto3
 from io import StringIO
 
 def fetch_tweets():
-    bearer_token = "AAAAAAAAAAAAAAAAAAAAAAgV5AEAAAAAKFQDFN7Y5iIDgpiruY8AAN%2B2xc8%3DlNk2AgcnIZWzxwZQ4hLgam4NHmOvqLpPw1FkguxoOAupbE0hlz"
+    bearer_token = "<token>"
 
     #initialize client
     client = tweepy.Client(bearer_token = bearer_token)
